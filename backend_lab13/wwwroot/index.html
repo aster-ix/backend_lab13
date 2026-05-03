@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог товаров</title>
+
+    <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+    <header class="header">
+        <h1>Каталог товаров</h1>
+    </header>
+
+    <main class="container">
+
+        <section class="controls">
+            <button id="btnLoad" class="btn btn-primary">Загрузить товары</button>
+            <button id="btnClear" class="btn btn-secondary">Очистить</button>
+
+            <div class="search-group">
+                <input type="number" id="inputId" placeholder="ID товара" min="1" />
+                <button id="btnFind" class="btn btn-primary">Найти по ID</button>
+            </div>
+        </section>
+
+        <p id="statusMsg" class="status-msg"></p>
+
+        <div id="productList" class="product-grid"></div>
+
+    </main>
+
+    <script src="/js/main.js"></script>
+
+</body>
+</html>
